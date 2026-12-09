@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E7490,100:7C3AED&height=220&section=header&text=Ivan%20Blagoev&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=CYBERSECURITY%20%7C%20AI%20SECURITY&descAlignY=62&descSize=17" alt="Ivan Blagoev — Cybersecurity" />
+<img width="100%" src="assets/cybersecurity-header.svg" alt="Ivan Blagoev — Cybersecurity Student" />
 
 <a href="https://github.com/ivanf93"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Offensive+Security;Threat+Detection+%26+Monitoring;AI+%26+LLM+Security;Cloud+%26+Infrastructure+Security" alt="Cybersecurity focus areas" /></a>
 
